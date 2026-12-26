@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV – Boukraa Nouha</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="entete" id="accueil">
+    <img src="images/photo.jpg" alt="Portrait de Boukraa Nouha" width="140" height="140">
+    <div>
+      <h1>Boukraa Nouha</h1>
+      <p>Étudiant(e) à l'ESEN, passionné(e) par le développement web.</p>
+    </div>
+  </header>
+
+  <nav class="barre" aria-label="Navigation principale">
+    <a href="#formation">Formation</a>
+    <a href="#experiences">Expériences</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+    <button type="button" id="btn-theme" aria-pressed="false">Mode sombre</button>
+  </nav>
+
+  <main>
+    <section id="formation">
+      <h2>Formation</h2>
+      <article>
+        <h3>Licence en Business Computing (BIS) – ESEN La Manouba</h3>
+        <p>2026 – 2027</p>
+      </article>
+      <article>
+        <h3>Baccalauréat (économie et gestion)</h3>
+        <p>2025</p>
+      </article>
+    </section>
+
+    <section id="experiences">
+      <h2>Expériences et stages</h2>
+      <article>
+        <h3>Stage d'observation/ stages d'été  –  comatco</h3>
+        <p>Été 2026 : décrivez ici vos missions.</p>
+      </article>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="competences">
+        <li><label for="c-html">HTML</label><progress id="c-html" max="100" value="80">80 %</progress></li>
+        <li><label for="c-css">CSS</label><progress id="c-css" max="100" value="70">70 %</progress></li>
+        <li><label for="c-js">JavaScript</label><progress id="c-js" max="100" value="55">55 %</progress></li>
+      </ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article>
+          <h3>To-Do List</h3>
+          <p>Gestion de tâches avec localStorage.</p>
+          <a href="../todo-list/">Voir le projet</a>
+        </article>
+        <article>
+          <h3>Restaurant</h3>
+          <p>Site vitrine responsive.</p>
+          <a href="../restaurant/">Voir le projet</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="form-contact" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" autocomplete="name" required>
+        <p class="erreur" id="erreur-nom" aria-live="polite"></p>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <p class="erreur" id="erreur-email" aria-live="polite"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <p class="erreur" id="erreur-message" aria-live="polite"></p>
+
+        <button type="submit">Envoyer</button>
+        <p id="succes" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Boukraa Nouha</p>
+  </footer>
+
+  <button type="button" id="btn-haut" aria-label="Retour en haut" hidden>↑</button>
+</body>
+</html>

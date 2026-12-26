@@ -1,0 +1,628 @@
+.titlepage>h2 {
+	font-weight: normal;
+	text-align: left;
+	font-family: Verdana;
+	color: #000000;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl .titlepage>h2 {
+	text-align: right;
+}
+.titlepage>p {
+	font-weight: normal;
+	text-align: left;
+	font-family: Verdana;
+	color: #000000;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl .titlepage>p {
+	text-align: right;
+}
+section.question {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 1px;
+	border-color: #C0C0C0;
+}
+section.question>p {
+	font-style: italic;
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.question>p {
+	text-align: right;
+}
+section.question div.scaleblock input:checked + label span, section.question div.scaleblock div.selected label span {
+	background-color: #297FCA;
+	color: #FFFFFF;
+}
+section.question>h3 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.question>h3 {
+	text-align: right;
+}
+section.question>div {
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.2rem;
+	line-height: 1.2;
+	min-height: 22px;
+}
+.rtl section.question>div {
+	text-align: right;
+}
+section.question div label {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+.rtl section.question div label {
+	text-align: right;
+}
+section.question div span.label {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+.rtl section.question div span.label {
+	text-align: right;
+}
+section.question div .unit {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	text-align: left;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+.rtl section.question div .unit {
+	text-align: right;
+}
+section.question .fleft input[type="radio"], section.question .fleft input[type="checkbox"], section.question .fright input[type="radio"], section.question .fright input[type="checkbox"] {
+	margin-top: 4px !important;
+}
+section.question div input {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.question div input {
+	text-align: right;
+}
+section.question .k-input[type="text"] {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.question .k-input[type="text"] {
+	text-align: right;
+}
+section.question div.numeric-slider {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+section.question div select {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.question div select {
+	text-align: right;
+}
+section.question div textarea {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.question div textarea {
+	text-align: right;
+}
+section.array {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 1px;
+	border-color: #C0C0C0;
+}
+section.array > table, section.array > table td, section.array > table th, section.array > table caption {
+	border-color: #C0C0C0;
+}
+section.array>p {
+	font-style: italic;
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>p {
+	text-align: right;
+}
+section.array div.scaleblock input:checked + label span, section.array div.scaleblock div.selected label span {
+	background-color: #297FCA;
+	color: #FFFFFF;
+}
+section.array>table caption, section.array>h3 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.array>table caption, section.array>h3 {
+	text-align: right;
+}
+section.array>table th.caption {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.array>table th.caption {
+	text-align: right;
+}
+section.array>h3 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.array>h3 {
+	text-align: right;
+}
+section.array>table caption p.caption-instruction {
+	font-style: italic;
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>table caption p.caption-instruction {
+	text-align: right;
+}
+section.array>table th span.array-title {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.array>table th span.array-title {
+	text-align: right;
+}
+section.array>table {
+	width: 100%;
+}
+section.array>table td {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+	padding-top: 3px;
+	padding-bottom: 3px;
+}
+section.array h4 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl section.array h4 {
+	text-align: right;
+}
+section.array .arrayquestion > .qslidewrapper {
+	border: 1px solid #7F7F7F;
+}
+section.array div label {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array div span.label {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array div .unit {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array .fleft input[type="radio"], section.array .fleft input[type="checkbox"], section.array .fright input[type="radio"], section.array .fright input[type="checkbox"] {
+	margin-top: 4px !important;
+}
+section.array div input {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array div input {
+	text-align: right;
+}
+section.array .k-input[type="text"] {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array .k-input[type="text"] {
+	text-align: right;
+}
+section.array div.numeric-slider {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+section.array div select {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array div select {
+	text-align: right;
+}
+section.array div textarea {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array div textarea {
+	text-align: right;
+}
+section.array>table td .unit {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array>table th {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array>section>h3 {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array.addressblock {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.2;
+}
+section.array>table input {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>table input {
+	text-align: right;
+}
+section.array>table select {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>table select {
+	text-align: right;
+}
+section.array>table textarea {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>table textarea {
+	text-align: right;
+}
+section.array>table div.font-entry:before {
+	font-weight: normal;
+	font-family: Calibri;
+	color: #000080;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl section.array>table div.font-entry:before {
+	text-align: right;
+}
+section.array>table tr.even td {
+	background-color: #F2F2F2 !IMPORTANT;
+}
+.object-media {
+	text-align: center;
+}
+.titlelvl1 {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 2px;
+	border-color: #001C50;
+}
+.titlelvl1>h2 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #FFFFFF;
+	background-color: #093367;
+	text-align: left;
+	font-size: 2.4rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl1>h2 {
+	text-align: right;
+}
+.titlelvl1>p {
+	font-style: italic;
+	font-weight: bold;
+	font-family: Calibri;
+	color: #3F3F3F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.6rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl1>p {
+	text-align: right;
+}
+a.skip-link {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #FFFFFF;
+	background-color: #093367;
+	text-align: left;
+	font-size: 2.4rem;
+	line-height: 1.2;
+}
+.rtl a.skip-link {
+	text-align: right;
+}
+.titlelvl2 {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 1px;
+	border-color: #093367;
+}
+.titlelvl2>h2 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #FFFFFF;
+	background-color: #446EA2;
+	text-align: left;
+	font-size: 1.9rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl2>h2 {
+	text-align: right;
+}
+.titlelvl2>p {
+	font-style: italic;
+	font-weight: bold;
+	font-family: Calibri;
+	color: #3F3F3F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl2>p {
+	text-align: right;
+}
+.titlelvl3 {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 6px;
+	border-color: #000000;
+}
+.titlelvl3>h2 {
+	font-weight: bold;
+	font-family: Verdana;
+	color: #7F7F7F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.6rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl3>h2 {
+	text-align: right;
+}
+.titlelvl3>p {
+	font-style: italic;
+	font-weight: bold;
+	font-family: Calibri;
+	color: #3F3F3F;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.3rem;
+	line-height: 1.2;
+}
+.rtl .titlelvl3>p {
+	text-align: right;
+}
+.object-text {
+	border: none;
+	-webkit-box-shadow: none;
+	-o-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	border-width: 1px;
+	border-color: #000000;
+	font-weight: normal;
+	font-family: Verdana;
+	color: #000000;
+	background-color: TRANSPARENT;
+	text-align: left;
+	font-size: 1.5rem;
+	line-height: 1.2;
+}
+.rtl .object-text {
+	text-align: right;
+}
+.object-btn button {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #FFFFFF;
+	text-align: center;
+	font-size: 1.5rem;
+	text-align: center;
+	width: 100%;
+}
+.navbtn a {
+	font-weight: normal;
+	font-family: Verdana;
+	color: #FFFFFF;
+	text-align: center;
+	font-size: 1.5rem;
+	text-align: center;
+}
+.ssv-btn.btnmod12 {
+	background-color: #7F7F7F;
+}
+.ssv-btn.btnmod34 {
+	background-color: #D8D8D8;
+	color: #7F7F7F;
+	box-shadow: none;
+	border: thin solid #7F7F7F;
+}
+ .pgbmod1 {
+	background: #3F3F3F;
+	background: none repeat scroll 0 0 rgba(127, 127, 127, 0.5);
+	box-shadow: 0 1px 2px rgba(127, 127, 127, 0.5);
+}
+ .ssv_pgbprec {
+	background: none repeat scroll 0 0 #7F7F7F;
+}
+.object-pgb .pgbmod3 .ssv_pgbprec {
+	background: none repeat scroll 0 0 #7F7F7F;
+}
+.object-pgb .pgbmod4 .filled {
+	background: none repeat scroll 0 0 #7F7F7F;
+}

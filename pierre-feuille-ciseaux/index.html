@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre-Feuille-Ciseaux - Nouha Boukraa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Pierre - Feuille - Ciseaux</h1>
+
+        <section class="scores" aria-label="Tableau des scores">
+            <div class="score-bloc">
+                <span class="label">Vous</span>
+                <span id="score-joueur" class="valeur">0</span>
+            </div>
+            <div class="score-bloc">
+                <span class="label">Ordinateur</span>
+                <span id="score-ordi" class="valeur">0</span>
+            </div>
+        </section>
+
+        <p class="instruction">Choisissez votre coup :</p>
+
+        <div class="choix">
+            <button type="button" class="btn-choix" data-choix="pierre">✊ Pierre</button>
+            <button type="button" class="btn-choix" data-choix="feuille">✋ Feuille</button>
+            <button type="button" class="btn-choix" data-choix="ciseaux">✌️ Ciseaux</button>
+        </div>
+
+        <section id="resultat-zone" aria-live="polite">
+            <p id="details-coups">En attente de votre premier coup...</p>
+            <p id="message-resultat"></p>
+        </section>
+
+        <button type="button" id="btn-reset">Réinitialiser le score</button>
+    </main>
+</body>
+</html>

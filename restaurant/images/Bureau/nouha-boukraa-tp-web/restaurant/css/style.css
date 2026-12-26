@@ -1,0 +1,36 @@
+:root { --principal: #1e3a8a; --clair: #fffbeb; --texte: #1f2937; }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Georgia, serif; line-height: 1.6; background: var(--clair); color: var(--texte); }
+
+.entete { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; background: var(--principal); }
+.entete a { color: #fff; text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: bold; }
+
+/* Mobile d'abord : menu caché, affiché par la classe .ouvert */
+.burger { font-size: 1.5rem; background: none; border: 0; color: #fff; cursor: pointer; }
+.menu { display: none; width: 100%; flex-direction: column; }
+.menu.ouvert { display: flex; }
+.menu a { padding: 0.5rem 0; }
+.menu a:hover, .menu a:focus-visible { text-decoration: underline; }
+
+section { max-width: 65rem; margin: 0 auto; padding: 2rem 1rem; scroll-margin-top: 4rem; }
+.heros { text-align: center; }
+.bouton { display: inline-block; padding: 0.6rem 1.2rem; border: 0; border-radius: 0.3rem; background: var(--principal); color: #fff; font: inherit; text-decoration: none; cursor: pointer; }
+
+.plats { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+.plat { overflow: hidden; background: #fff; border-radius: 0.75rem; text-align: center; box-shadow: 0 2px 8px rgb(0 0 0 / 10%); transition: transform 0.3s, box-shadow 0.3s; }
+.plat:hover { transform: translateY(-6px); box-shadow: 0 10px 20px rgb(0 0 0 / 20%); }
+.plat img { display: block; width: 100%; height: auto; }
+.prix { font-weight: bold; color: var(--principal); }
+
+form { display: flex; flex-direction: column; max-width: 28rem; }
+input { font: inherit; padding: 0.5rem; border: 1px solid #6b7280; border-radius: 0.3rem; }
+.erreur { min-height: 1.6em; margin: 0; color: #b91c1c; }
+footer { padding: 1.5rem 1rem; text-align: center; background: var(--principal); color: #fff; }
+footer a { color: #fff; }
+
+@media (min-width: 48rem) {
+  .burger { display: none; }
+  .menu { display: flex; flex-direction: row; width: auto; gap: 1.5rem; }
+}

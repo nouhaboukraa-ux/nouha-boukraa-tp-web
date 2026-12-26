@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar Jasmin – Restaurant tunisien</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="#accueil">Dar Jasmin</a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="heros">
+      <h1>Bienvenue à Dar Jasmin</h1>
+      <p>La cuisine tunisienne comme à la maison.</p>
+      <a class="bouton" href="#reservation">Réserver une table</a>
+    </section>
+
+    <section id="carte">
+      <h2>La carte</h2>
+      <div class="plats">
+        <article class="plat">
+          <img src="images/couscous.jpg" alt="Assiette de couscous" width="300" height="200">
+          <h3>Couscous à l'agneau</h3>
+          <p class="prix">22 TND</p>
+        </article>
+        <article class="plat">
+          <img src="images/brik.jpg" alt="Assiette de brik à l'œuf" width="300" height="200">
+          <h3>Brik à l'œuf</h3>
+          <p class="prix">6 TND</p>
+        </article>
+        <article class="plat">
+          <img src="images/makroud.jpg" alt="Assiette de makroud" width="300" height="200">
+          <h3>Makroud</h3>
+          <p class="prix">8 TND</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p> notre restaurant met à l’honneur une cuisine généreuse et conviviale, préparée à partir de produits frais. Que ce soit pour un déjeuner rapide ou un dîner entre proches, on s’occupe de tout pour que vous vous sentiez comme à la maison. »</p>
+    </section>
+
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="form-reservation" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+        <p class="erreur" id="erreur-nom" aria-live="polite"></p>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+        <p class="erreur" id="erreur-date" aria-live="polite"></p>
+
+        <label for="personnes">Nombre de personnes (1 à 20)</label>
+        <input type="number" id="personnes" name="personnes" min="1" max="20" required>
+        <p class="erreur" id="erreur-personnes" aria-live="polite"></p>
+
+        <button type="submit" class="bouton">Réserver</button>
+        <p id="confirmation" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ouvert du mardi au dimanche, 12h – 23h</p>
+    <address>Avenue Habib Bourguiba, Tunis – <a href="mailto:contact@DarJasmin.com">contact@DarJasmin.com</a></address>
+  </footer>
+</body>
+</html>

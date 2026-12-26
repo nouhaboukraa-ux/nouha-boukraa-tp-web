@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh;
+     display: grid;
+      place-items: center;
+       padding: 1rem; font-family: system-ui, sans-serif;
+        background: #ecfdf5;
+         color: #064e3b; }
+main { width: 100%;
+     max-width: 26rem;
+      padding: 1.5rem;
+       background: #fff;
+        border-radius: 0.75rem;
+         box-shadow: 0 4px 14px rgb(0 0 0 / 10%); }
+form { display: flex; flex-direction:
+     column; gap: 0.5rem; }
+input, select, button { font: inherit;
+     padding: 0.55rem;
+      border: 1px solid #047857;
+       border-radius: 0.3rem; }
+button { background: #047857;
+     color: #fff; cursor: pointer; }
+output { display: block;
+     min-height: 3.5rem; padding: 0.75rem;
+      text-align: center;
+       font-size: 1.3rem;
+        font-weight: bold;
+         background: #d1fae5;
+          border-radius: 0.4rem; 
+          overflow-wrap: anywhere; }
+output.erreur { color: #b91c1c;
+     background: #fee2e2; }

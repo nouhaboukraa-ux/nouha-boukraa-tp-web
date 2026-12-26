@@ -1,0 +1,149 @@
+:root {
+    --fond: #f4f6f9;
+    --carte: #ffffff;
+    --texte: #1f2937;
+    --accent: #7c3aed;
+    --accent-fonce: #6d28d9;
+    --gagne: #15803d;
+    --perdu: #b91c1c;
+    --egalite: #b45309;
+    --bordure: #e5e7eb;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1.5rem;
+}
+
+.container {
+    width: 100%;
+    max-width: 32rem;
+    background: var(--carte);
+    padding: 2rem;
+    border-radius: 0.8rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+h1 {
+    margin-top: 0;
+    color: var(--accent);
+    font-size: 1.65rem;
+}
+
+.scores {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.score-bloc {
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 0.6rem;
+    padding: 0.8rem 1.5rem;
+    min-width: 7rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.score-bloc .label {
+    font-size: 0.85rem;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+.score-bloc .valeur {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.instruction {
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.choix {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-choix {
+    flex: 1;
+    min-width: 7.5rem;
+    font: inherit;
+    font-weight: 600;
+    padding: 0.85rem 1rem;
+    background: var(--accent);
+    color: #ffffff;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.btn-choix:hover {
+    background: var(--accent-fonce);
+    transform: translateY(-2px);
+}
+
+#resultat-zone {
+    min-height: 4.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#details-coups {
+    margin: 0 0 0.4rem;
+    color: #4b5563;
+}
+
+#message-resultat {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+#message-resultat.gagne {
+    color: var(--gagne);
+}
+
+#message-resultat.perdu {
+    color: var(--perdu);
+}
+
+#message-resultat.egalite {
+    color: var(--egalite);
+}
+
+#btn-reset {
+    font: inherit;
+    font-weight: 600;
+    padding: 0.65rem 1.25rem;
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 0.4rem;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+#btn-reset:hover {
+    background: var(--accent);
+    color: #ffffff;
+}
